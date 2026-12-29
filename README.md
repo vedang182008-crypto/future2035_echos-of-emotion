@@ -1,7 +1,7 @@
 # The Quiet, Kind World
 **Team Echos of Emotion** · Future of the Human Mind: 2035 · Theme: Perception
 
-▶ **Play it here:** https://thequitekindworld1.vercel.app
+▶ **Play it here:** https://future2035echos-of-emotion.vercel.app
 
 It is April 2030. Arjun is 24, and his Amma has died. He starts using Smritika, an AI grief app that talks in her voice. Its "Comfort Mode" quietly filters what he sees and hears. Six choices lead him to one of three futures in 2035: **desirable**, **middling** or **cautionary**.
 
